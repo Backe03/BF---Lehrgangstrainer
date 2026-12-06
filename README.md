@@ -10,7 +10,7 @@
 ## Installation (ein Upload, erst bei eigener Freigabe)
 1. Auf dem iPhone in der aktuellen App den Lernstand über Sicherung exportieren und sicher ablegen. Bei v0.1 gegebenenfalls die dort vorhandene Backup-Funktion nutzen.
 2. ZIP auf dem Computer entpacken. In https://github.com/Backe03/BF-LernAPP auf dem Branch main die Dateien `index.html`, `app.js`, `questions.js`, `sw.js`, `manifest.json`, `icon.png`, `icon512.png`, `.nojekyll` und `README.md` in das Stammverzeichnis hochladen. `PRUEFBERICHT.md` ist optional. Nicht den ZIP-Ordner selbst hochladen.
-3. Ein gemeinsamer Commit. GitHub Pages Deployment prüfen. Die Adresse https://backe03.github.io/BF-LernAPP/ bleibt unverändert.
+3. Ein gemeinsamer Commit. GitHub Pages Deployment prüfen. Die Adresse https://backe03.github.io/BF-LernAPP/ ist die neue Adresse nach der Repository-Umbenennung.
 4. iPhone-App online öffnen, Version v0.4 prüfen. Gegebenenfalls nach abgeschlossener Einheit neu laden. Nicht vorsorglich Website-Daten löschen oder die App entfernen, da dies den lokalen Lernstand löschen kann.
 5. Erst nach einem Online-Aufruf den Flugmodus-Test durchführen. Bei Problemen zurück zum bisherigen Commit; vor einem Rückwechsel Lernstand sichern.
 

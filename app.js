@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id), main=$('main'), all=[...questions,...variants], lookup=new Map(all.map(q=>[q[0],q]));
-const KEY='bf-progress', DAY=86400000, VERSION='0.4', REPORT_KEY='bf-question-reports', REPO='https://github.com/Backe03/BF---Lehrgangstrainer';
+const KEY='bf-progress', DAY=86400000, VERSION='0.4', REPORT_KEY='bf-question-reports', REPO='https://github.com/Backe03/BF-LernAPP';
 let reports=[];try{let r=JSON.parse(localStorage.getItem(REPORT_KEY)||'[]');if(Array.isArray(r))reports=r.filter(x=>x&&typeof x.id==='string'&&typeof x.questionId==='string'&&typeof x.body==='string');}catch{}
 let state={}, queue=[], pos=0, mode='quiz', results=[], locked=false, favorites=new Set(), scope='home';
 try{let raw=JSON.parse(localStorage.getItem(KEY)||'{}');if(raw&&typeof raw==='object'&&!Array.isArray(raw))state=raw;favorites=new Set(JSON.parse(localStorage.getItem('bf-favorites')||'[]'));}catch{}

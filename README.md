@@ -9,8 +9,8 @@
 
 ## Installation (ein Upload, erst bei eigener Freigabe)
 1. Auf dem iPhone in der aktuellen App den Lernstand über Sicherung exportieren und sicher ablegen. Bei v0.1 gegebenenfalls die dort vorhandene Backup-Funktion nutzen.
-2. ZIP auf dem Computer entpacken. In https://github.com/Backe03/BF---Lehrgangstrainer auf dem Branch main die Dateien `index.html`, `app.js`, `questions.js`, `sw.js`, `manifest.json`, `icon.png`, `icon512.png`, `.nojekyll` und `README.md` in das Stammverzeichnis hochladen. `PRUEFBERICHT.md` ist optional. Nicht den ZIP-Ordner selbst hochladen.
-3. Ein gemeinsamer Commit. GitHub Pages Deployment prüfen. Die Adresse https://backe03.github.io/BF---Lehrgangstrainer/ bleibt unverändert.
+2. ZIP auf dem Computer entpacken. In https://github.com/Backe03/BF-LernAPP auf dem Branch main die Dateien `index.html`, `app.js`, `questions.js`, `sw.js`, `manifest.json`, `icon.png`, `icon512.png`, `.nojekyll` und `README.md` in das Stammverzeichnis hochladen. `PRUEFBERICHT.md` ist optional. Nicht den ZIP-Ordner selbst hochladen.
+3. Ein gemeinsamer Commit. GitHub Pages Deployment prüfen. Die Adresse https://backe03.github.io/BF-LernAPP/ bleibt unverändert.
 4. iPhone-App online öffnen, Version v0.4 prüfen. Gegebenenfalls nach abgeschlossener Einheit neu laden. Nicht vorsorglich Website-Daten löschen oder die App entfernen, da dies den lokalen Lernstand löschen kann.
 5. Erst nach einem Online-Aufruf den Flugmodus-Test durchführen. Bei Problemen zurück zum bisherigen Commit; vor einem Rückwechsel Lernstand sichern.
 
@@ -31,7 +31,7 @@
 1. „Frage melden“ antippen, Grund auswählen und optional eine Korrektur oder Fundstelle eingeben. Im Prüfungsmodus steht die Funktion erst in der Auflösung zur Verfügung, damit keine Lösungen vorzeitig sichtbar werden.
 2. „Meldung speichern“ speichert den Entwurf auf diesem Gerät. Unter „Meldungen“ lassen sich Entwürfe auch offline ansehen oder als `bf-fragemeldungen.json` exportieren.
 3. Online „GitHub-Meldung öffnen“ antippen. Titel und Text mit Fragen-ID, App-Version, Frage, Antwortoptionen, Erklärung und Quelle sind vorausgefüllt. Bei GitHub anmelden, Text prüfen und „Submit new issue“ anklicken. Erst damit ist die Meldung veröffentlicht.
-4. In GitHub unter https://github.com/Backe03/BF---Lehrgangstrainer/issues findet der Repository-Inhaber alle abgeschickten Meldungen. Bei Bedarf Issues aktivieren: Repository → Settings → General → Features → Issues.
+4. In GitHub unter https://github.com/Backe03/BF-LernAPP/issues findet der Repository-Inhaber alle abgeschickten Meldungen. Bei Bedarf Issues aktivieren: Repository → Settings → General → Features → Issues.
 5. Lokale Entwürfe werden nicht automatisch synchronisiert oder nach dem Absenden gelöscht. Die App kann den GitHub-Status nicht prüfen. Nach erfolgreicher Übermittlung kannst du den Entwurf manuell löschen. GitHub Issues sind öffentlich; keine personenbezogenen Daten oder internen Unterlagen eingeben.
 
 Die GitHub-Pages-App enthält keine Zugangsdaten, keinen API-Token und keine automatische Schreibfunktion für das Repository.

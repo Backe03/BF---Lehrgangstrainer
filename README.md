@@ -1,2 +1,2 @@
-# BF---Lehrgangstrainer
-Lernprogramm für Theorie von B1 - FüLG
+# BF FührungsTrainer Bayern – 0.1
+Alle Dateien aus dem ZIP direkt in das Hauptverzeichnis eines öffentlichen GitHub-Repositories hochladen. Settings → Pages → Deploy from a branch → main / (root) → Save. Veröffentlichte HTTPS-Adresse in Safari öffnen, Teilen → Zum Home-Bildschirm. Erst online vollständig laden, dann Offline-Modus testen. Lernstand lokal; regelmäßig JSON exportieren. Keine vertraulichen Inhalte veröffentlichen. 19 Startfragen, keine amtliche Prüfungssammlung. Fachliche Endprüfung ausstehend. Bei Updates Cache-Version in sw.js erhöhen.
